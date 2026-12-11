@@ -2,8 +2,6 @@
 
 - [DEMO LINK](https://nasytheslayer.github.io/ReactPhoneCatalog/)
 
-- [Figma design](https://www.figma.com/file/uEetgWenSRxk9jgiym6Yzp/Phone-catalog-redesign?node-id=1%3A2)
-
 ## General info
 The project is a web application for internet mobile store developed using React with TypeScript, Redux for state management, and SCSS for styling. It is designed to showcase and manage a list of products, fetching data from a RESTful API.
 
