@@ -3,16 +3,16 @@
 - [DEMO LINK](https://nasytheslayer.github.io/ReactPhoneCatalog/)
 
 ## General info
-The project is a web application for internet mobile store developed using React with TypeScript, Redux for state management, and SCSS for styling. It is designed to showcase and manage a list of products, fetching data from a RESTful API.
+The project is a web application for internet mobile store developed using React with TypeScript, the Context API for cart and favorites state, and SCSS for styling. It is designed to showcase and manage a list of products, fetching product data from a static JSON API provided by Mate Academy.
 
 ## Technologies
 Project was created with:
 * React, React Router
-* Redux
+* React Context API
 * TypeScript
 * SCSS, BEM methodology
 * ESLint
-* RESTful API
+* Fetch API
 
 ## Setup
 1. Use 14 version of node.js:
